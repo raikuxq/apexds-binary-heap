@@ -1,6 +1,6 @@
 {
   "name": "@apexds/binary-heap",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Minimal binary heap for TypeScript. Generic, tree-backed, and built to stay out of your way.",
   "scripts": {
     "build:lib": "rimraf ./lib && vite build",
